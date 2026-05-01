@@ -1,0 +1,212 @@
+{
+  "customers": [
+    {
+      "customer_id": "c_001",
+      "name": "Priya",
+      "language_pref": "hi-en mix",
+      "age_band": "25-35",
+      "city": "Delhi",
+      "locality": "Lajpat Nagar",
+      "lat": 28.5655,
+      "lng": 77.2434,
+      "merchant_id": "m_001",
+      "state": "lapsed_soft",
+      "preferences": {
+        "categories": ["dentists"],
+        "preferred_slots": "weekday_evening",
+        "discount_sensitivity": 0.7
+      },
+      "visit_history": [
+        { "merchant_id": "m_001", "service": "cleaning", "date": "2025-11-04" },
+        { "merchant_id": "m_001", "service": "whitening", "date": "2026-01-15" }
+      ]
+    },
+    {
+      "customer_id": "c_002",
+      "name": "Rohit",
+      "language_pref": "english",
+      "age_band": "35-45",
+      "city": "Mumbai",
+      "locality": "Andheri West",
+      "lat": 19.1364,
+      "lng": 72.8296,
+      "merchant_id": "m_002",
+      "state": "active",
+      "preferences": {
+        "categories": ["dentists"],
+        "preferred_slots": "saturday_morning",
+        "discount_sensitivity": 0.5
+      },
+      "visit_history": [
+        { "merchant_id": "m_002", "service": "root_canal_consult", "date": "2026-02-12" }
+      ]
+    },
+    {
+      "customer_id": "c_003",
+      "name": "Sneha",
+      "language_pref": "te-en mix",
+      "age_band": "25-35",
+      "city": "Hyderabad",
+      "locality": "Kapra",
+      "lat": 17.4840,
+      "lng": 78.5941,
+      "merchant_id": "m_003",
+      "state": "active",
+      "preferences": {
+        "categories": ["salons"],
+        "preferred_slots": "saturday_afternoon",
+        "discount_sensitivity": 0.4
+      },
+      "visit_history": [
+        { "merchant_id": "m_003", "service": "balayage", "date": "2025-09-14" },
+        { "merchant_id": "m_003", "service": "hair_spa", "date": "2026-01-20" },
+        { "merchant_id": "m_003", "service": "manicure", "date": "2026-03-10" }
+      ]
+    },
+    {
+      "customer_id": "c_004",
+      "name": "Kavya",
+      "language_pref": "english",
+      "age_band": "20-25",
+      "city": "Hyderabad",
+      "locality": "Kapra",
+      "lat": 17.4855,
+      "lng": 78.5950,
+      "merchant_id": "m_003",
+      "state": "new",
+      "preferences": {
+        "categories": ["salons"],
+        "preferred_slots": "saturday",
+        "discount_sensitivity": 0.8
+      },
+      "visit_history": [
+        { "merchant_id": "m_003", "service": "bridal_trial", "date": "2026-03-22" }
+      ]
+    },
+    {
+      "customer_id": "c_005",
+      "name": "Amit",
+      "language_pref": "hi-en mix",
+      "age_band": "25-35",
+      "city": "Delhi",
+      "locality": "Sant Nagar",
+      "lat": 28.6820,
+      "lng": 77.1997,
+      "merchant_id": "m_005",
+      "state": "active",
+      "preferences": {
+        "categories": ["restaurants"],
+        "preferred_slots": "fri_sat_night",
+        "discount_sensitivity": 0.6
+      },
+      "visit_history": [
+        { "merchant_id": "m_005", "service": "delivery_pizza", "date": "2026-04-12" },
+        { "merchant_id": "m_005", "service": "dine_in", "date": "2026-04-22" }
+      ]
+    },
+    {
+      "customer_id": "c_006",
+      "name": "Naveen",
+      "language_pref": "kn-en mix",
+      "age_band": "30-40",
+      "city": "Bangalore",
+      "locality": "Indiranagar",
+      "lat": 12.9784,
+      "lng": 77.6408,
+      "merchant_id": "m_006",
+      "state": "active",
+      "preferences": {
+        "categories": ["restaurants"],
+        "preferred_slots": "weekday_lunch",
+        "discount_sensitivity": 0.3
+      },
+      "visit_history": [
+        { "merchant_id": "m_006", "service": "weekday_thali", "date": "2025-06-05" },
+        { "merchant_id": "m_006", "service": "filter_coffee", "date": "2026-04-25" }
+      ]
+    },
+    {
+      "customer_id": "c_007",
+      "name": "Arjun",
+      "language_pref": "english",
+      "age_band": "25-35",
+      "city": "Bangalore",
+      "locality": "HSR Layout",
+      "lat": 12.9116,
+      "lng": 77.6389,
+      "merchant_id": "m_007",
+      "state": "active",
+      "preferences": {
+        "categories": ["gyms"],
+        "preferred_slots": "weekday_7am",
+        "discount_sensitivity": 0.5
+      },
+      "visit_history": [
+        { "merchant_id": "m_007", "service": "membership", "date": "2026-01-05" },
+        { "merchant_id": "m_007", "service": "PT_session", "date": "2026-04-21" }
+      ]
+    },
+    {
+      "customer_id": "c_008",
+      "name": "Rashmi",
+      "language_pref": "english",
+      "age_band": "30-40",
+      "city": "Bangalore",
+      "locality": "HSR Layout",
+      "lat": 12.9121,
+      "lng": 77.6400,
+      "merchant_id": "m_007",
+      "state": "lapsed_hard",
+      "preferences": {
+        "categories": ["gyms"],
+        "preferred_slots": "weekday_evening",
+        "discount_sensitivity": 0.9
+      },
+      "visit_history": [
+        { "merchant_id": "m_007", "service": "membership", "date": "2025-09-10" }
+      ]
+    },
+    {
+      "customer_id": "c_009",
+      "name": "Sumitra",
+      "language_pref": "ta-en mix",
+      "age_band": "45-55",
+      "city": "Chennai",
+      "locality": "Mylapore",
+      "lat": 13.0337,
+      "lng": 80.2707,
+      "merchant_id": "m_008",
+      "state": "active",
+      "preferences": {
+        "categories": ["gyms"],
+        "preferred_slots": "morning_6am",
+        "discount_sensitivity": 0.2
+      },
+      "visit_history": [
+        { "merchant_id": "m_008", "service": "yoga_intermediate", "date": "2025-04-12" },
+        { "merchant_id": "m_008", "service": "pilates", "date": "2026-04-26" }
+      ]
+    },
+    {
+      "customer_id": "c_010",
+      "name": "Mr. Sharma",
+      "language_pref": "hi",
+      "age_band": "65-75",
+      "city": "Jaipur",
+      "locality": "Malviya Nagar",
+      "lat": 26.8629,
+      "lng": 75.8095,
+      "merchant_id": "m_009",
+      "state": "active",
+      "preferences": {
+        "categories": ["pharmacies"],
+        "preferred_slots": "morning_delivery",
+        "discount_sensitivity": 0.8
+      },
+      "visit_history": [
+        { "merchant_id": "m_009", "service": "chronic_rx", "date": "2024-08-10" },
+        { "merchant_id": "m_009", "service": "chronic_rx", "date": "2026-04-22" }
+      ]
+    }
+  ]
+}

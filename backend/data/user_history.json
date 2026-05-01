@@ -1,0 +1,648 @@
+{
+  "users": {
+    "c_005": [
+      {
+        "merchant_id": "m_005",
+        "service": "Buy 1 Pizza Get 1 Free (Tue-Thu)",
+        "date": "2026-05-01",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_005",
+        "service": "Buy 1 Pizza Get 1 Free (Tue-Thu)",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:47:45.928Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_006",
+        "service": "Weekday Lunch Thali @ ₹149",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:47:45.934Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_001",
+        "service": "Free Consultation",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:50:45.764Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_008",
+        "service": "Free Body Composition Analysis",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:50:45.790Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_001",
+        "service": "Dental Cleaning @ ₹299",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T20:04:45.244Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_008",
+        "service": "First Month @ ₹499",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T20:05:24.836Z",
+        "source": "recommendation"
+      }
+    ],
+    "c_010": [
+      {
+        "merchant_id": "m_009",
+        "service": "Senior Citizen 15% OFF",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:47:53.487Z",
+        "source": "recommendation"
+      }
+    ],
+    "c_001": [
+      {
+        "merchant_id": "m_001",
+        "service": "past_visit_seed",
+        "date": "2026-04-10",
+        "timestamp": "2026-05-01T19:50:45.720Z",
+        "source": "simulation_seed"
+      },
+      {
+        "merchant_id": "m_001",
+        "service": "Free Consultation",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:50:45.744Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_001",
+        "service": "Dental Cleaning @ ₹299",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:50:45.773Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_008",
+        "service": "Free Body Composition Analysis",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:56:36.634Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_008",
+        "service": "First Month @ ₹499",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:58:09.172Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_007",
+        "service": "3 FREE Trial Classes",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:58:56.647Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_005",
+        "service": "Buy 1 Pizza Get 1 Free (Tue-Thu)",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:59:49.064Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_003",
+        "service": "Haircut @ ₹99",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T20:00:18.350Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_003",
+        "service": "Hair Spa @ ₹499",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T20:02:05.349Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_009",
+        "service": "Senior Citizen 15% OFF",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T20:02:09.230Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_009",
+        "service": "Free Home Delivery > ₹499",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T20:04:29.168Z",
+        "source": "recommendation"
+      }
+    ],
+    "c_002": [
+      {
+        "merchant_id": "m_001",
+        "service": "Free Consultation",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:50:45.751Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_001",
+        "service": "Dental Cleaning @ ₹299",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:50:45.777Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_008",
+        "service": "Free Body Composition Analysis",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T20:00:02.598Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_008",
+        "service": "First Month @ ₹499",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T20:02:28.462Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_007",
+        "service": "3 FREE Trial Classes",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T20:04:18.120Z",
+        "source": "recommendation"
+      }
+    ],
+    "c_003": [
+      {
+        "merchant_id": "m_003",
+        "service": "Haircut @ ₹99",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:50:45.755Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_003",
+        "service": "Hair Spa @ ₹499",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:50:45.782Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_008",
+        "service": "Free Body Composition Analysis",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:50:45.798Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_008",
+        "service": "First Month @ ₹499",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:50:45.803Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_007",
+        "service": "3 FREE Trial Classes",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:58:09.232Z",
+        "source": "recommendation"
+      }
+    ],
+    "c_004": [
+      {
+        "merchant_id": "m_003",
+        "service": "Haircut @ ₹99",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:50:45.760Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_003",
+        "service": "Hair Spa @ ₹499",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:50:45.787Z",
+        "source": "recommendation"
+      }
+    ],
+    "c_006": [
+      {
+        "merchant_id": "m_006",
+        "service": "Weekday Lunch Thali @ ₹149",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:50:45.769Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_007",
+        "service": "3 FREE Trial Classes",
+        "date": "2026-05-01",
+        "timestamp": "2026-05-01T19:50:45.793Z",
+        "source": "recommendation"
+      }
+    ]
+  },
+  "recommendations": {
+    "c_005": [
+      {
+        "merchant_id": "m_005",
+        "merchant_name": "SK Pizza Junction",
+        "category": "restaurants",
+        "city": "Delhi",
+        "locality": "Sant Nagar",
+        "offer_id": "o_005",
+        "offer_title": "Buy 1 Pizza Get 1 Free (Tue-Thu)",
+        "discount_pct": 50,
+        "timestamp": "2026-05-01T19:47:45.921Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_006",
+        "merchant_name": "Mylari South Indian Cafe",
+        "category": "restaurants",
+        "city": "Bangalore",
+        "locality": "Indiranagar",
+        "offer_id": "o_006",
+        "offer_title": "Weekday Lunch Thali @ ₹149",
+        "discount_pct": 25,
+        "timestamp": "2026-05-01T19:47:45.932Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_001",
+        "merchant_name": "Dr. Meera's Dental Clinic",
+        "category": "dentists",
+        "city": "Delhi",
+        "locality": "Lajpat Nagar",
+        "offer_id": "o_002",
+        "offer_title": "Free Consultation",
+        "discount_pct": 100,
+        "timestamp": "2026-05-02T08:30:00",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_008",
+        "merchant_name": "Zen Yoga Studio",
+        "category": "gyms",
+        "city": "Chennai",
+        "locality": "Mylapore",
+        "offer_id": "o_009",
+        "offer_title": "Free Body Composition Analysis",
+        "discount_pct": 100,
+        "timestamp": "2026-05-02T19:30:00",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_001",
+        "merchant_name": "Dr. Meera's Dental Clinic",
+        "category": "dentists",
+        "city": "Delhi",
+        "locality": "Lajpat Nagar",
+        "offer_id": "o_001",
+        "offer_title": "Dental Cleaning @ ₹299",
+        "discount_pct": 40,
+        "timestamp": "2026-05-01T20:04:45.238Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_008",
+        "merchant_name": "Zen Yoga Studio",
+        "category": "gyms",
+        "city": "Chennai",
+        "locality": "Mylapore",
+        "offer_id": "o_008",
+        "offer_title": "First Month @ ₹499",
+        "discount_pct": 60,
+        "timestamp": "2026-05-01T20:05:24.833Z",
+        "source": "recommendation"
+      }
+    ],
+    "c_010": [
+      {
+        "merchant_id": "m_009",
+        "merchant_name": "Apollo Health Plus Pharmacy",
+        "category": "pharmacies",
+        "city": "Jaipur",
+        "locality": "Malviya Nagar",
+        "offer_id": "o_011",
+        "offer_title": "Senior Citizen 15% OFF",
+        "discount_pct": 15,
+        "timestamp": "2026-05-01T19:47:53.480Z",
+        "source": "recommendation"
+      }
+    ],
+    "c_002": [
+      {
+        "merchant_id": "m_002",
+        "merchant_name": "Legacy Merchant",
+        "category": "restaurants",
+        "city": "Pune",
+        "locality": "Baner",
+        "offer_id": "sim_offer_location_seed",
+        "offer_title": "Legacy Offer",
+        "discount_pct": 10,
+        "timestamp": "2026-05-01T19:50:45.712Z",
+        "source": "simulation_seed"
+      },
+      {
+        "merchant_id": "m_001",
+        "merchant_name": "Dr. Meera's Dental Clinic",
+        "category": "dentists",
+        "city": "Delhi",
+        "locality": "Lajpat Nagar",
+        "offer_id": "o_002",
+        "offer_title": "Free Consultation",
+        "discount_pct": 100,
+        "timestamp": "2026-05-02T08:30:00",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_001",
+        "merchant_name": "Dr. Meera's Dental Clinic",
+        "category": "dentists",
+        "city": "Delhi",
+        "locality": "Lajpat Nagar",
+        "offer_id": "o_001",
+        "offer_title": "Dental Cleaning @ ₹299",
+        "discount_pct": 40,
+        "timestamp": "2026-05-02T19:30:00",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_008",
+        "merchant_name": "Zen Yoga Studio",
+        "category": "gyms",
+        "city": "Chennai",
+        "locality": "Mylapore",
+        "offer_id": "o_009",
+        "offer_title": "Free Body Composition Analysis",
+        "discount_pct": 100,
+        "timestamp": "2026-05-01T20:00:02.562Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_008",
+        "merchant_name": "Zen Yoga Studio",
+        "category": "gyms",
+        "city": "Chennai",
+        "locality": "Mylapore",
+        "offer_id": "o_008",
+        "offer_title": "First Month @ ₹499",
+        "discount_pct": 60,
+        "timestamp": "2026-05-01T20:02:28.451Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_007",
+        "merchant_name": "PowerHouse Fitness",
+        "category": "gyms",
+        "city": "Bangalore",
+        "locality": "HSR Layout",
+        "offer_id": "o_007",
+        "offer_title": "3 FREE Trial Classes",
+        "discount_pct": 100,
+        "timestamp": "2026-05-01T20:04:18.111Z",
+        "source": "recommendation"
+      }
+    ],
+    "c_001": [
+      {
+        "merchant_id": "m_001",
+        "merchant_name": "Dr. Meera's Dental Clinic",
+        "category": "dentists",
+        "city": "Delhi",
+        "locality": "Lajpat Nagar",
+        "offer_id": "o_002",
+        "offer_title": "Free Consultation",
+        "discount_pct": 100,
+        "timestamp": "2026-05-02T08:30:00",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_001",
+        "merchant_name": "Dr. Meera's Dental Clinic",
+        "category": "dentists",
+        "city": "Delhi",
+        "locality": "Lajpat Nagar",
+        "offer_id": "o_001",
+        "offer_title": "Dental Cleaning @ ₹299",
+        "discount_pct": 40,
+        "timestamp": "2026-05-02T19:30:00",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_008",
+        "merchant_name": "Zen Yoga Studio",
+        "category": "gyms",
+        "city": "Chennai",
+        "locality": "Mylapore",
+        "offer_id": "o_009",
+        "offer_title": "Free Body Composition Analysis",
+        "discount_pct": 100,
+        "timestamp": "2026-05-01T19:56:36.613Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_008",
+        "merchant_name": "Zen Yoga Studio",
+        "category": "gyms",
+        "city": "Chennai",
+        "locality": "Mylapore",
+        "offer_id": "o_008",
+        "offer_title": "First Month @ ₹499",
+        "discount_pct": 60,
+        "timestamp": "2026-05-01T19:58:09.161Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_007",
+        "merchant_name": "PowerHouse Fitness",
+        "category": "gyms",
+        "city": "Bangalore",
+        "locality": "HSR Layout",
+        "offer_id": "o_007",
+        "offer_title": "3 FREE Trial Classes",
+        "discount_pct": 100,
+        "timestamp": "2026-05-01T19:58:56.640Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_005",
+        "merchant_name": "SK Pizza Junction",
+        "category": "restaurants",
+        "city": "Delhi",
+        "locality": "Sant Nagar",
+        "offer_id": "o_005",
+        "offer_title": "Buy 1 Pizza Get 1 Free (Tue-Thu)",
+        "discount_pct": 50,
+        "timestamp": "2026-05-01T19:59:49.049Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_003",
+        "merchant_name": "Studio11 Family Salon",
+        "category": "salons",
+        "city": "Hyderabad",
+        "locality": "Kapra",
+        "offer_id": "o_003",
+        "offer_title": "Haircut @ ₹99",
+        "discount_pct": 50,
+        "timestamp": "2026-05-01T20:00:18.344Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_003",
+        "merchant_name": "Studio11 Family Salon",
+        "category": "salons",
+        "city": "Hyderabad",
+        "locality": "Kapra",
+        "offer_id": "o_004",
+        "offer_title": "Hair Spa @ ₹499",
+        "discount_pct": 30,
+        "timestamp": "2026-05-01T20:02:05.308Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_009",
+        "merchant_name": "Apollo Health Plus Pharmacy",
+        "category": "pharmacies",
+        "city": "Jaipur",
+        "locality": "Malviya Nagar",
+        "offer_id": "o_011",
+        "offer_title": "Senior Citizen 15% OFF",
+        "discount_pct": 15,
+        "timestamp": "2026-05-01T20:02:09.224Z",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_009",
+        "merchant_name": "Apollo Health Plus Pharmacy",
+        "category": "pharmacies",
+        "city": "Jaipur",
+        "locality": "Malviya Nagar",
+        "offer_id": "o_010",
+        "offer_title": "Free Home Delivery > ₹499",
+        "discount_pct": 0,
+        "timestamp": "2026-05-01T20:04:29.161Z",
+        "source": "recommendation"
+      }
+    ],
+    "c_003": [
+      {
+        "merchant_id": "m_003",
+        "merchant_name": "Studio11 Family Salon",
+        "category": "salons",
+        "city": "Hyderabad",
+        "locality": "Kapra",
+        "offer_id": "o_003",
+        "offer_title": "Haircut @ ₹99",
+        "discount_pct": 50,
+        "timestamp": "2026-05-02T08:30:00",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_003",
+        "merchant_name": "Studio11 Family Salon",
+        "category": "salons",
+        "city": "Hyderabad",
+        "locality": "Kapra",
+        "offer_id": "o_004",
+        "offer_title": "Hair Spa @ ₹499",
+        "discount_pct": 30,
+        "timestamp": "2026-05-02T19:30:00",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_008",
+        "merchant_name": "Zen Yoga Studio",
+        "category": "gyms",
+        "city": "Chennai",
+        "locality": "Mylapore",
+        "offer_id": "o_009",
+        "offer_title": "Free Body Composition Analysis",
+        "discount_pct": 100,
+        "timestamp": "2026-05-02T20:10:00",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_008",
+        "merchant_name": "Zen Yoga Studio",
+        "category": "gyms",
+        "city": "Chennai",
+        "locality": "Mylapore",
+        "offer_id": "o_008",
+        "offer_title": "First Month @ ₹499",
+        "discount_pct": 60,
+        "timestamp": "2026-05-02T20:20:00",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_007",
+        "merchant_name": "PowerHouse Fitness",
+        "category": "gyms",
+        "city": "Bangalore",
+        "locality": "HSR Layout",
+        "offer_id": "o_007",
+        "offer_title": "3 FREE Trial Classes",
+        "discount_pct": 100,
+        "timestamp": "2026-05-01T19:58:09.229Z",
+        "source": "recommendation"
+      }
+    ],
+    "c_004": [
+      {
+        "merchant_id": "m_003",
+        "merchant_name": "Studio11 Family Salon",
+        "category": "salons",
+        "city": "Hyderabad",
+        "locality": "Kapra",
+        "offer_id": "o_003",
+        "offer_title": "Haircut @ ₹99",
+        "discount_pct": 50,
+        "timestamp": "2026-05-02T08:30:00",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_003",
+        "merchant_name": "Studio11 Family Salon",
+        "category": "salons",
+        "city": "Hyderabad",
+        "locality": "Kapra",
+        "offer_id": "o_004",
+        "offer_title": "Hair Spa @ ₹499",
+        "discount_pct": 30,
+        "timestamp": "2026-05-02T19:30:00",
+        "source": "recommendation"
+      }
+    ],
+    "c_006": [
+      {
+        "merchant_id": "m_006",
+        "merchant_name": "Mylari South Indian Cafe",
+        "category": "restaurants",
+        "city": "Bangalore",
+        "locality": "Indiranagar",
+        "offer_id": "o_006",
+        "offer_title": "Weekday Lunch Thali @ ₹149",
+        "discount_pct": 25,
+        "timestamp": "2026-05-02T08:30:00",
+        "source": "recommendation"
+      },
+      {
+        "merchant_id": "m_007",
+        "merchant_name": "PowerHouse Fitness",
+        "category": "gyms",
+        "city": "Bangalore",
+        "locality": "HSR Layout",
+        "offer_id": "o_007",
+        "offer_title": "3 FREE Trial Classes",
+        "discount_pct": 100,
+        "timestamp": "2026-05-02T19:30:00",
+        "source": "recommendation"
+      }
+    ]
+  }
+}

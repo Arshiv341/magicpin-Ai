@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Magicpin AI · Engagement System</title>
+  <meta name="description" content="AI-powered merchant recommendation and engagement system for Magicpin — personalized offers delivered through intelligent trigger analysis." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated background orbs -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="14" fill="url(#grad)" />
+            <path d="M10 16 L16 10 L22 16 L16 22 Z" fill="white" opacity="0.9" />
+            <circle cx="16" cy="16" r="3" fill="white" />
+            <defs>
+              <linearGradient id="grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FF4D6D"/>
+                <stop offset="1" stop-color="#C9184A"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-brand">magicpin</span>
+          <span class="logo-tag">AI Engagement</span>
+        </div>
+      </div>
+      <div class="header-status">
+        <span class="status-dot"></span>
+        <span class="status-label">System Active</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main content -->
+  <main class="main">
+
+    <!-- Hero section -->
+    <section class="hero">
+      <h1 class="hero-title">
+        AI-Powered <span class="gradient-text">Merchant Engagement</span>
+      </h1>
+      <p class="hero-subtitle">
+        Enter a customer ID to trigger the AI recommendation engine — analyzes behavior,
+        finds nearby merchants, and scores the best offer using real-time data.
+      </p>
+    </section>
+
+    <!-- Query panel -->
+    <section class="query-panel" id="query-panel">
+      <div class="panel-header">
+        <div class="panel-icon">⚡</div>
+        <div>
+          <h2 class="panel-title">Get Recommendation</h2>
+          <p class="panel-desc">Select a customer or type a custom ID</p>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label for="customer-id-input" class="input-label">Customer ID</label>
+        <div class="input-wrapper">
+          <span class="input-prefix">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+            </svg>
+          </span>
+          <input
+            type="text"
+            id="customer-id-input"
+            class="id-input"
+            placeholder="e.g. c_001"
+            autocomplete="off"
+            spellcheck="false"
+          />
+        </div>
+      </div>
+
+      <!-- Quick select customers -->
+      <div class="quick-select">
+        <span class="qs-label">Quick select:</span>
+        <div class="qs-chips" id="qs-chips">
+          <button class="qs-chip" data-id="c_001">Priya (Delhi)</button>
+          <button class="qs-chip" data-id="c_002">Rohit (Mumbai)</button>
+          <button class="qs-chip" data-id="c_003">Sneha (Hyderabad)</button>
+          <button class="qs-chip" data-id="c_005">Amit (Delhi)</button>
+          <button class="qs-chip" data-id="c_006">Naveen (Bangalore)</button>
+          <button class="qs-chip" data-id="c_007">Arjun (Bangalore)</button>
+          <button class="qs-chip" data-id="c_008">Rashmi (Bangalore)</button>
+          <button class="qs-chip" data-id="c_010">Mr. Sharma (Jaipur)</button>
+        </div>
+      </div>
+
+      <button class="cta-btn" id="recommend-btn">
+        <span class="btn-icon">✦</span>
+        <span class="btn-text">Get Recommendation</span>
+        <span class="btn-spinner" id="btn-spinner" hidden>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+          </svg>
+        </span>
+      </button>
+    </section>
+
+    <!-- Error banner -->
+    <div class="error-banner" id="error-banner" hidden>
+      <span class="error-icon">⚠</span>
+      <span class="error-msg" id="error-msg"></span>
+    </div>
+
+    <!-- Result area -->
+    <section class="result-area" id="result-area" hidden>
+
+      <!-- Result card -->
+      <div class="result-card" id="result-card">
+        <div class="result-header">
+          <div class="result-badge">Best Match</div>
+          <div class="result-score-chip" id="score-chip"></div>
+        </div>
+
+        <!-- Merchant info -->
+        <div class="merchant-block" id="merchant-block">
+          <div class="merchant-avatar" id="merchant-avatar"></div>
+          <div class="merchant-info">
+            <h3 class="merchant-name" id="merchant-name"></h3>
+            <div class="merchant-meta" id="merchant-meta"></div>
+            <div class="merchant-tags" id="merchant-tags"></div>
+          </div>
+          <div class="merchant-dist" id="merchant-dist"></div>
+        </div>
+
+        <!-- Offer highlight -->
+        <div class="offer-strip" id="offer-strip">
+          <div class="offer-icon">🏷</div>
+          <div class="offer-details">
+            <div class="offer-title" id="offer-title"></div>
+            <div class="offer-discount" id="offer-discount"></div>
+          </div>
+        </div>
+
+        <!-- Score breakdown -->
+        <div class="score-breakdown">
+          <div class="sb-title">Score Breakdown</div>
+          <div class="sb-bars" id="sb-bars"></div>
+          <div class="sb-formula">
+            score = <span class="f-val f-disc" id="f-disc">—</span> <span class="f-op">+</span>
+            <span class="f-val f-dist" id="f-dist">—</span> <span class="f-op">+</span>
+            <span class="f-val f-pref" id="f-pref">—</span>
+          </div>
+        </div>
+
+        <!-- Trigger info -->
+        <div class="trigger-block" id="trigger-block" hidden>
+          <div class="trig-label">Active Trigger</div>
+          <div class="trig-content" id="trig-content"></div>
+        </div>
+
+        <!-- Rationale -->
+        <div class="rationale-block" id="rationale-block">
+          <div class="rat-label">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            AI Rationale
+          </div>
+          <p class="rat-text" id="rat-text"></p>
+        </div>
+
+        <!-- Customer info -->
+        <div class="customer-row" id="customer-row">
+          <div class="cr-label">Customer</div>
+          <div class="cr-detail" id="cr-detail"></div>
+        </div>
+      </div>
+
+      <!-- Alternatives -->
+      <div class="alternatives-section" id="alt-section" hidden>
+        <h3 class="alt-title">Other Candidates</h3>
+        <div class="alt-grid" id="alt-grid"></div>
+      </div>
+
+      <!-- Decision log -->
+      <div class="log-section">
+        <div class="log-header" id="log-toggle">
+          <span class="log-title">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            Decision Flow Logs
+          </span>
+          <span class="log-toggle-icon" id="log-icon">▼</span>
+        </div>
+        <div class="log-body" id="log-body">
+          <pre class="log-pre" id="log-pre"></pre>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Magicpin AI Engagement System · Powered by Node.js + Express · Scoring Engine v1.0</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+{
+  "triggers": [
+    {
+      "id": "trg_001",
+      "kind": "research_digest",
+      "source": "external",
+      "scope": "merchant",
+      "merchant_id": "m_001",
+      "customer_id": null,
+      "urgency": 2,
+      "payload": {
+        "category": "dentists",
+        "headline": "3-mo fluoride recall cuts caries recurrence 38% vs 6-mo (JIDA Oct 2026, 2100-patient trial)",
+        "action": "share_with_patients"
+      }
+    },
+    {
+      "id": "trg_002",
+      "kind": "regulation_change",
+      "source": "external",
+      "scope": "merchant",
+      "merchant_id": "m_001",
+      "customer_id": null,
+      "urgency": 4,
+      "payload": {
+        "category": "dentists",
+        "headline": "DCI revised radiograph dose limits — comply by Dec 15, 2026",
+        "deadline": "2026-12-15"
+      }
+    },
+    {
+      "id": "trg_003",
+      "kind": "recall_due",
+      "source": "internal",
+      "scope": "customer",
+      "merchant_id": "m_001",
+      "customer_id": "c_001",
+      "urgency": 3,
+      "payload": {
+        "service_due": "6_month_cleaning",
+        "slots": ["Wed 5 Nov, 6pm", "Thu 6 Nov, 5pm"]
+      }
+    },
+    {
+      "id": "trg_004",
+      "kind": "perf_dip",
+      "source": "internal",
+      "scope": "merchant",
+      "merchant_id": "m_002",
+      "customer_id": null,
+      "urgency": 4,
+      "payload": {
+        "metric": "calls",
+        "delta_pct": -50,
+        "window": "7d"
+      }
+    },
+    {
+      "id": "trg_005",
+      "kind": "renewal_due",
+      "source": "internal",
+      "scope": "merchant",
+      "merchant_id": "m_002",
+      "customer_id": null,
+      "urgency": 4,
+      "payload": {
+        "days_remaining": 12,
+        "plan": "Pro",
+        "renewal_amount": 4999
+      }
+    },
+    {
+      "id": "trg_006",
+      "kind": "festival_upcoming",
+      "source": "external",
+      "scope": "merchant",
+      "merchant_id": "m_003",
+      "customer_id": null,
+      "urgency": 1,
+      "payload": {
+        "festival": "Diwali",
+        "days_until": 188,
+        "action": "create_offer_post"
+      }
+    },
+    {
+      "id": "trg_007",
+      "kind": "ipl_match_today",
+      "source": "external",
+      "scope": "merchant",
+      "merchant_id": "m_005",
+      "customer_id": null,
+      "urgency": 3,
+      "payload": {
+        "match": "DC vs MI",
+        "match_time": "7:30 PM",
+        "action": "push_combo_deal"
+      }
+    },
+    {
+      "id": "trg_008",
+      "kind": "perf_spike",
+      "source": "internal",
+      "scope": "merchant",
+      "merchant_id": "m_008",
+      "customer_id": null,
+      "urgency": 1,
+      "payload": {
+        "metric": "calls",
+        "delta_pct": 15,
+        "driver": "kids_yoga_post"
+      }
+    },
+    {
+      "id": "trg_009",
+      "kind": "supply_alert",
+      "source": "external",
+      "scope": "merchant",
+      "merchant_id": "m_009",
+      "customer_id": null,
+      "urgency": 5,
+      "payload": {
+        "molecule": "atorvastatin",
+        "batches": ["AT2024-1102", "AT2024-1108"],
+        "action": "notify_affected_customers"
+      }
+    },
+    {
+      "id": "trg_010",
+      "kind": "winback_eligible",
+      "source": "internal",
+      "scope": "merchant",
+      "merchant_id": "m_004",
+      "customer_id": null,
+      "urgency": 2,
+      "payload": {
+        "days_since_expiry": 38,
+        "lapsed_customers": 24,
+        "action": "resubscribe_pitch"
+      }
+    },
+    {
+      "id": "trg_011",
+      "kind": "milestone_reached",
+      "source": "internal",
+      "scope": "merchant",
+      "merchant_id": "m_006",
+      "customer_id": null,
+      "urgency": 1,
+      "payload": {
+        "metric": "review_count",
+        "current": 145,
+        "milestone": 150
+      }
+    },
+    {
+      "id": "trg_012",
+      "kind": "competitor_opened",
+      "source": "external",
+      "scope": "merchant",
+      "merchant_id": "m_001",
+      "customer_id": null,
+      "urgency": 2,
+      "payload": {
+        "competitor": "Smile Studio",
+        "distance_km": 1.3,
+        "their_offer": "Dental Cleaning @ ₹199",
+        "action": "strengthen_own_offer"
+      }
+    },
+    {
+      "id": "trg_013",
+      "kind": "seasonal_perf_dip",
+      "source": "internal",
+      "scope": "merchant",
+      "merchant_id": "m_007",
+      "customer_id": null,
+      "urgency": 1,
+      "payload": {
+        "season": "post_resolution_window_apr_jun",
+        "delta_pct": -30,
+        "action": "summer_campaign"
+      }
+    },
+    {
+      "id": "trg_014",
+      "kind": "gbp_unverified",
+      "source": "internal",
+      "scope": "merchant",
+      "merchant_id": "m_010",
+      "customer_id": null,
+      "urgency": 3,
+      "payload": {
+        "estimated_uplift_pct": 30,
+        "verification_path": "postcard_or_phone",
+        "action": "initiate_verification"
+      }
+    },
+    {
+      "id": "trg_015",
+      "kind": "customer_lapsed_hard",
+      "source": "internal",
+      "scope": "customer",
+      "merchant_id": "m_007",
+      "customer_id": "c_008",
+      "urgency": 3,
+      "payload": {
+        "days_since_last_visit": 57,
+        "previous_focus": "weight_loss",
+        "action": "winback_offer"
+      }
+    }
+  ]
+}

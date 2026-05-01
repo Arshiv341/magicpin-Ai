@@ -1,0 +1,192 @@
+{
+  "merchants": [
+    {
+      "merchant_id": "m_001",
+      "name": "Dr. Meera's Dental Clinic",
+      "category": "dentists",
+      "city": "Delhi",
+      "locality": "Lajpat Nagar",
+      "lat": 28.5665,
+      "lng": 77.2424,
+      "verified": true,
+      "rating": 4.6,
+      "reviews_count": 88,
+      "subscription": { "status": "active", "plan": "Pro", "days_remaining": 82 },
+      "offers": [
+        { "id": "o_001", "title": "Dental Cleaning @ ₹299", "discount_pct": 40, "status": "active" },
+        { "id": "o_002", "title": "Free Consultation", "discount_pct": 100, "status": "active" }
+      ],
+      "performance": { "views": 2410, "calls": 18, "ctr": 0.021, "ctr_delta": 0.02 },
+      "signals": ["ctr_below_peer", "stale_posts"],
+      "owner_name": "Dr. Meera"
+    },
+    {
+      "merchant_id": "m_002",
+      "name": "Bharat Dental Care",
+      "category": "dentists",
+      "city": "Mumbai",
+      "locality": "Andheri West",
+      "lat": 19.1374,
+      "lng": 72.8306,
+      "verified": false,
+      "rating": 4.1,
+      "reviews_count": 45,
+      "subscription": { "status": "active", "plan": "Pro", "days_remaining": 12 },
+      "offers": [],
+      "performance": { "views": 980, "calls": 4, "ctr": 0.018, "ctr_delta": -0.10 },
+      "signals": ["renewal_due_soon", "perf_dip_severe", "dormant"],
+      "owner_name": "Dr. Bharat"
+    },
+    {
+      "merchant_id": "m_003",
+      "name": "Studio11 Family Salon",
+      "category": "salons",
+      "city": "Hyderabad",
+      "locality": "Kapra",
+      "lat": 17.4843,
+      "lng": 78.5938,
+      "verified": true,
+      "rating": 4.9,
+      "reviews_count": 298,
+      "subscription": { "status": "active", "plan": "Pro", "days_remaining": 145 },
+      "offers": [
+        { "id": "o_003", "title": "Haircut @ ₹99", "discount_pct": 50, "status": "active" },
+        { "id": "o_004", "title": "Hair Spa @ ₹499", "discount_pct": 30, "status": "active" }
+      ],
+      "performance": { "views": 4980, "calls": 62, "ctr": 0.048, "ctr_delta": 0.05 },
+      "signals": ["high_engagement", "above_peer_ctr"],
+      "owner_name": "Lakshmi"
+    },
+    {
+      "merchant_id": "m_004",
+      "name": "Glamour Lounge Spa & Salon",
+      "category": "salons",
+      "city": "Pune",
+      "locality": "Aundh",
+      "lat": 18.5593,
+      "lng": 73.8078,
+      "verified": true,
+      "rating": 4.2,
+      "reviews_count": 67,
+      "subscription": { "status": "expired", "plan": "Pro", "days_since_expiry": 38 },
+      "offers": [],
+      "performance": { "views": 1200, "calls": 8, "ctr": 0.022, "ctr_delta": -0.04 },
+      "signals": ["winback_eligible", "perf_dip_post_expiry", "dormant"],
+      "owner_name": "Anjali"
+    },
+    {
+      "merchant_id": "m_005",
+      "name": "SK Pizza Junction",
+      "category": "restaurants",
+      "city": "Delhi",
+      "locality": "Sant Nagar",
+      "lat": 28.6825,
+      "lng": 77.1992,
+      "verified": false,
+      "rating": 4.3,
+      "reviews_count": 112,
+      "subscription": { "status": "trial", "plan": "Trial", "days_remaining": 7 },
+      "offers": [
+        { "id": "o_005", "title": "Buy 1 Pizza Get 1 Free (Tue-Thu)", "discount_pct": 50, "status": "active" }
+      ],
+      "performance": { "views": 2200, "calls": 12, "ctr": 0.020, "ctr_delta": 0.08 },
+      "signals": ["new_merchant", "trial_ending_soon", "ipl_eligible"],
+      "owner_name": "Suresh"
+    },
+    {
+      "merchant_id": "m_006",
+      "name": "Mylari South Indian Cafe",
+      "category": "restaurants",
+      "city": "Bangalore",
+      "locality": "Indiranagar",
+      "lat": 12.9780,
+      "lng": 77.6412,
+      "verified": true,
+      "rating": 4.7,
+      "reviews_count": 143,
+      "subscription": { "status": "active", "plan": "Pro", "days_remaining": 240 },
+      "offers": [
+        { "id": "o_006", "title": "Weekday Lunch Thali @ ₹149", "discount_pct": 25, "status": "active" }
+      ],
+      "performance": { "views": 12400, "calls": 88, "ctr": 0.032, "ctr_delta": 0.05 },
+      "signals": ["high_volume", "stable_growth"],
+      "owner_name": "Suresh"
+    },
+    {
+      "merchant_id": "m_007",
+      "name": "PowerHouse Fitness",
+      "category": "gyms",
+      "city": "Bangalore",
+      "locality": "HSR Layout",
+      "lat": 12.9118,
+      "lng": 77.6385,
+      "verified": true,
+      "rating": 4.5,
+      "reviews_count": 189,
+      "subscription": { "status": "active", "plan": "Pro", "days_remaining": 95 },
+      "offers": [
+        { "id": "o_007", "title": "3 FREE Trial Classes", "discount_pct": 100, "status": "active" }
+      ],
+      "performance": { "views": 1480, "calls": 22, "ctr": 0.052, "ctr_delta": -0.35 },
+      "signals": ["seasonal_dip", "above_peer_ctr"],
+      "owner_name": "Karthik"
+    },
+    {
+      "merchant_id": "m_008",
+      "name": "Zen Yoga Studio",
+      "category": "gyms",
+      "city": "Chennai",
+      "locality": "Mylapore",
+      "lat": 13.0340,
+      "lng": 80.2710,
+      "verified": true,
+      "rating": 4.8,
+      "reviews_count": 91,
+      "subscription": { "status": "active", "plan": "Pro", "days_remaining": 180 },
+      "offers": [
+        { "id": "o_008", "title": "First Month @ ₹499", "discount_pct": 60, "status": "active" },
+        { "id": "o_009", "title": "Free Body Composition Analysis", "discount_pct": 100, "status": "active" }
+      ],
+      "performance": { "views": 880, "calls": 18, "ctr": 0.062, "ctr_delta": 0.15 },
+      "signals": ["high_retention", "boutique_segment"],
+      "owner_name": "Padma"
+    },
+    {
+      "merchant_id": "m_009",
+      "name": "Apollo Health Plus Pharmacy",
+      "category": "pharmacies",
+      "city": "Jaipur",
+      "locality": "Malviya Nagar",
+      "lat": 26.8625,
+      "lng": 75.8090,
+      "verified": true,
+      "rating": 4.6,
+      "reviews_count": 210,
+      "subscription": { "status": "active", "plan": "Pro", "days_remaining": 60 },
+      "offers": [
+        { "id": "o_010", "title": "Free Home Delivery > ₹499", "discount_pct": 0, "status": "active" },
+        { "id": "o_011", "title": "Senior Citizen 15% OFF", "discount_pct": 15, "status": "active" }
+      ],
+      "performance": { "views": 1850, "calls": 38, "ctr": 0.045, "ctr_delta": 0.08 },
+      "signals": ["above_peer_calls", "high_repeat_rate"],
+      "owner_name": "Ramesh"
+    },
+    {
+      "merchant_id": "m_010",
+      "name": "Sunrise Medicos",
+      "category": "pharmacies",
+      "city": "Lucknow",
+      "locality": "Gomti Nagar",
+      "lat": 26.8483,
+      "lng": 81.0150,
+      "verified": false,
+      "rating": 3.9,
+      "reviews_count": 28,
+      "subscription": { "status": "active", "plan": "Basic", "days_remaining": 200 },
+      "offers": [],
+      "performance": { "views": 720, "calls": 14, "ctr": 0.041, "ctr_delta": 0.05 },
+      "signals": ["unverified_gbp", "no_active_offers"],
+      "owner_name": "Vikas"
+    }
+  ]
+}
